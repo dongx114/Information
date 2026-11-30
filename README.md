@@ -1,1 +1,1 @@
-https://instances-leu-lobby-popular.trycloudflare.com
+https://semester-smithsonian-orientation-qld.trycloudflare.com
