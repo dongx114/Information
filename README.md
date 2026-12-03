@@ -1,1 +1,1 @@
-https://semester-smithsonian-orientation-qld.trycloudflare.com
+https://term-dee-push-permitted.trycloudflare.com
